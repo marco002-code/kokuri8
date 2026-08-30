@@ -1,0 +1,4 @@
+# DAFTAR REKAP SKOR PRETEST KOKURIKULER KELAS VIII
+# SMP MUHAMMADIYAH 1 YOGYAKARTA (TP 2026/2027)
+# Format: [WAKTU] | NAMA | KELAS | SKOR | BENAR | SALAH
+# =========================================================================
